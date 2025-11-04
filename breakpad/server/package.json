@@ -15,9 +15,9 @@
   },
   "license": "GPL-3.0",
   "dependencies": {
-    "express": "~4.10.4",
-    "body-parser": "~1.10.0",
-    "multer": "~0.1.6",
+    "express": "~5.1.0",
+    "body-parser": "~2.2.0",
+    "multer": "~2.0.2",
     "fs-extra": "~0.12.0"
   }
 }
